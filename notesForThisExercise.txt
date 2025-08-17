@@ -1,0 +1,24 @@
+python3 -m venv .venv 
+
+source bin/activate    
+
+pip install --upgrade pip
+
+pip install "langchain-core>=0.3,<0.4" \
+            "langchain-community>=0.3,<0.4" \
+            "langchain-openai>=0.1" 
+
+pip install pypdf pymupdf           # PDF
+=======================================
+
+for OcrLoader you need to install:
+
+pip install \
+  "langchain-core>=0.3,<0.4" \
+  "langchain-community>=0.3,<0.4" \
+  "unstructured[pdf,detect,tesseract]" \
+  pypdf pillow
+
+но я уже их загрузил:
+brew install poppler
+brew install tesseract
